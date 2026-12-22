@@ -74,4 +74,4 @@ Améliorations possibles :
 
 ## 7. Vidéo de présentation
 
-Lien : [à ajouter]
+Lien : (https://www.loom.com/share/a68d7059988d479aa0b37cb4ac987fe6)
